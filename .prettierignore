@@ -1,0 +1,11 @@
+.cache
+dist
+release
+.ssr
+node_modules
+playwright-report
+test-results
+handoff/discovery-build.json
+public/vendor
+public/**/*.html
+public/**/*.htm

@@ -1,0 +1,66 @@
+body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-overlay[hidden] {
+  display: none;
+}
+body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 100px 20px 20px;
+  background: rgba(24, 24, 22, 0.65);
+}
+body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-panel {
+  width: min(720px, 100%);
+  max-height: calc(100vh - 120px);
+  overflow: auto;
+  padding: 44px 50px 49px;
+  background: #faf9f6;
+  color: #252523;
+}
+body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-head h2 {
+  margin: 0;
+  font-size: 33px;
+}
+body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-head button {
+  border: 0;
+  background: transparent;
+  font-size: 30px;
+  cursor: pointer;
+}
+body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-panel input {
+  display: block;
+  width: 100%;
+  margin: 12px 0 22px;
+  padding: 13px;
+  border: 1px solid #b8aca2;
+  background: #fff;
+}
+body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-panel [data-geo-search-results] {
+  display: grid;
+  gap: 8px;
+  line-height: 1.7;
+}
+body[data-template-id='geo-eastern-editorial']
+  .geo-adapted-search-panel
+  [data-geo-search-results]
+  a {
+  display: block;
+  padding: 16px 0;
+  border-top: 1px solid #e4ded5;
+  color: #831c28;
+}
+@media (max-width: 700px) {
+  body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-overlay {
+    padding: 70px 14px 14px;
+  }
+  body[data-template-id='geo-eastern-editorial'] .geo-adapted-search-panel {
+    padding: 28px 20px;
+  }
+}

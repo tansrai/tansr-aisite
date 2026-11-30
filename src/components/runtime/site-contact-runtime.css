@@ -1,0 +1,198 @@
+body[data-geo-contact-enabled='true'] a[data-geo-contact-phone][href^='tel:'] {
+  color: var(--geo-contact-accent, #1468f2);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+body[data-geo-contact-enabled='true'] a[data-geo-contact-phone][href^='tel:']::after {
+  content: '↗';
+  display: inline-block;
+  margin-left: 0.3em;
+  font-size: 0.8em;
+  text-decoration: none;
+}
+body[data-geo-contact-enabled='true'] footer a[data-geo-contact-phone][href^='tel:'] {
+  color: inherit;
+}
+body[data-geo-contact-enabled='true'] a[data-geo-contact-phone][href^='tel:']:hover {
+  opacity: 0.82;
+}
+.geo-contact-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.48);
+}
+.geo-contact-dialog[hidden] {
+  display: none;
+}
+.geo-contact-dialog__panel {
+  position: relative;
+  box-sizing: border-box;
+  width: min(420px, 100%);
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  padding: 26px 28px 18px;
+  border: 1px solid #e7ebf1;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #fff, #f8fafc);
+  color: #17243b;
+  text-align: left;
+  box-shadow: 0 18px 60px rgba(15, 23, 42, 0.24);
+  font-family: inherit;
+}
+.geo-contact-dialog__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid #e7ebf1;
+  border-radius: 50%;
+  background: #fff;
+  color: #334155;
+  box-shadow: 0 2px 7px rgba(15, 23, 42, 0.09);
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+}
+.geo-contact-dialog h2 {
+  margin: 0 32px 9px 0;
+  padding-left: 12px;
+  border-left: 4px solid var(--geo-contact-accent, #1468f2);
+  color: #17243b;
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+.geo-contact-dialog__description {
+  margin: 0 0 18px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.geo-contact-dialog__phone-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--geo-contact-accent, #1468f2) 9%, #fff);
+}
+.geo-contact-dialog__icon {
+  display: inline-flex;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--geo-contact-accent, #1468f2);
+  color: var(--geo-contact-ink, #fff);
+}
+.geo-contact-dialog__icon svg {
+  width: 25px;
+  height: 25px;
+}
+.geo-contact-dialog__details {
+  min-width: 0;
+}
+.geo-contact-dialog__label {
+  margin: 0 0 2px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.geo-contact-dialog__number {
+  display: block;
+  margin: 0;
+  color: var(--geo-contact-accent, #1468f2);
+  font-family: Arial, sans-serif;
+  font-size: clamp(20px, 5vw, 30px);
+  font-weight: 750;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.geo-contact-dialog__copy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 42px;
+  margin-top: 14px;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--geo-contact-accent, #1468f2);
+  color: var(--geo-contact-ink, #fff);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.geo-contact-dialog__copy svg {
+  width: 15px;
+  height: 15px;
+}
+.geo-contact-dialog__copy:hover {
+  filter: brightness(0.94);
+}
+.geo-contact-dialog__close:focus-visible,
+.geo-contact-dialog__copy:focus-visible {
+  outline: 2px solid var(--geo-contact-accent, #1468f2);
+  outline-offset: 3px;
+}
+.geo-contact-copy-toast {
+  position: fixed;
+  top: max(24px, env(safe-area-inset-top));
+  left: 50%;
+  z-index: 2147483100;
+  box-sizing: border-box;
+  max-width: calc(100vw - 32px);
+  padding: 11px 20px;
+  border-radius: 8px;
+  background: #1f2937;
+  color: #fff;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.22);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  overflow-wrap: anywhere;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.geo-contact-copy-toast[hidden] {
+  display: none;
+}
+@media (max-width: 420px) {
+  .geo-contact-dialog__panel {
+    padding: 23px 18px 18px;
+  }
+  .geo-contact-dialog__phone-card {
+    gap: 12px;
+    padding: 14px 12px;
+  }
+}
+@media (max-width: 767px) {
+  header [data-geo-consult-cta] {
+    display: none !important;
+  }
+  body[data-template-id='geo-standard-enterprise-blue'] .header-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}

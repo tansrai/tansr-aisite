@@ -1,0 +1,8 @@
+.cache/
+.ssr/
+dist/
+release/
+node_modules/
+playwright-report/
+test-results/
+.env

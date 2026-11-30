@@ -1,0 +1,91 @@
+@scope (body[data-site-route="/"]) {
+  [data-geo-home-display-image] {
+    position: relative !important;
+    display: block !important;
+    container-type: inline-size;
+    aspect-ratio: 16/9;
+    width: 100%;
+    min-height: 0 !important;
+    border-radius: 28px !important;
+    overflow: hidden !important;
+    background: #edf5ff !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    filter: none !important;
+    transform: none !important;
+  }
+  [data-geo-home-display-image] > img.geo-display-composite {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    filter: none !important;
+    transform: none !important;
+  }
+  [data-geo-home-display-image] > img.geo-display-background {
+    position: absolute !important;
+    inset: 0 !important;
+    display: none !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    filter: none !important;
+    transform: none !important;
+  }
+  .geo-display-band {
+    display: none !important;
+    position: absolute !important;
+    inset: 0 !important;
+    height: auto !important;
+    color: #fff;
+    pointer-events: none;
+  }
+  .geo-display-band-art {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+  }
+  .geo-display-title,
+  .geo-display-service {
+    position: absolute;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    pointer-events: auto;
+    font-family: GeoDisplay, sans-serif;
+  }
+  .geo-display-divider {
+    position: absolute;
+    bottom: 8.4%;
+    height: 5.5%;
+    width: 1px;
+    background: #a5cff6;
+    pointer-events: none;
+  }
+
+  .geo-display-caption {
+    position: static !important;
+    display: contents !important;
+  }
+
+  @font-face {
+    font-family: GeoDisplay;
+    src: url('/site-assets/user_348/knowledge-v2/display-image-font-e9c3ef5778705c9e032d46ce.ttf')
+      format('truetype');
+    font-weight: 600;
+    font-display: swap;
+  }
+}

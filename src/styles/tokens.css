@@ -1,0 +1,15 @@
+:root {
+  color-scheme: light;
+  font-family:
+    Inter,
+    'PingFang SC',
+    'Microsoft YaHei',
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --site-background: #ffffff;
+  --site-foreground: #111827;
+  --site-focus: #2563eb;
+}
