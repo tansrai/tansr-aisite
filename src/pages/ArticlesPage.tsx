@@ -22,8 +22,8 @@ const bodyAttributes: Readonly<Record<string, string>> = {
 const structuredData: readonly string[] = resolveStructuredData([
   'geo-jsonld:35e45847261d177b1933c0db58c53af790ad497e50072b23be32676670afc6e6',
   'geo-jsonld:ddbc701f78b78549a14567b2f375b7d7cd63ede0e0a51f187e6e49dd29c8c3d1',
-  '{"@context":"https://schema.org","@type":"WebPage","description":"浏览 Tansr 产品理念、安全与隐私、模型计费、开发资源与商务合作等知识内容，了解智能体接入、运行边界与合规口径。","inLanguage":"zh-CN","name":"Tansr 技术文章与知识中心 | 杭州云联慧算科技有限公司","url":"http://ai.tansr.com/articles"}',
-  '{"@context":"https://schema.org","@id":"http://ai.tansr.com/#articles","@type":"WebPage","about":{"@type":"Organization","description":"杭州云联慧算科技有限公司以 Tansr 为核心产品方向，致力于成为人类与智能体之间的桥梁。公司连接模型、数据、工具、业务与运行环境，把通用智能体能力组织为易于接入和复用的产品基础，帮助个人、开发者与企业将需求转化为可运行、可检查并能够持续发展的智能产品","name":"杭州云联慧算科技有限公司"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"技术文章与知识中心","position":1}]},"description":"浏览 Tansr 产品理念、安全与隐私、模型计费、开发资源与商务合作等知识内容，了解智能体接入、运行边界与合规口径。","inLanguage":"zh-CN","isPartOf":{"@id":"http://ai.tansr.com/#website","@type":"WebSite","name":"杭州云联慧算科技有限公司官网","url":"http://ai.tansr.com/"},"keywords":["Tansr","智能体","产品理念","安全与隐私","模型计费","开发资源"],"name":"Tansr 技术文章与知识中心 | 杭州云联慧算科技有限公司","position":2,"url":"http://ai.tansr.com/#articles"}',
+  '{"@context":"https://schema.org","@type":"WebPage","description":"浏览 Tansr 产品理念、安全与隐私、模型计费、开发资源与商务合作等知识内容，了解智能体接入、运行边界与合规口径。","inLanguage":"zh-CN","name":"Tansr 技术文章与知识中心 | 杭州云联慧算科技有限公司","url":"https://ai.tansr.com/articles"}',
+  '{"@context":"https://schema.org","@id":"https://ai.tansr.com/#articles","@type":"WebPage","about":{"@type":"Organization","description":"杭州云联慧算科技有限公司以 Tansr 为核心产品方向，致力于成为人类与智能体之间的桥梁。公司连接模型、数据、工具、业务与运行环境，把通用智能体能力组织为易于接入和复用的产品基础，帮助个人、开发者与企业将需求转化为可运行、可检查并能够持续发展的智能产品","name":"杭州云联慧算科技有限公司"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"技术文章与知识中心","position":1}]},"description":"浏览 Tansr 产品理念、安全与隐私、模型计费、开发资源与商务合作等知识内容，了解智能体接入、运行边界与合规口径。","inLanguage":"zh-CN","isPartOf":{"@id":"https://ai.tansr.com/#website","@type":"WebSite","name":"杭州云联慧算科技有限公司官网","url":"https://ai.tansr.com/"},"keywords":["Tansr","智能体","产品理念","安全与隐私","模型计费","开发资源"],"name":"Tansr 技术文章与知识中心 | 杭州云联慧算科技有限公司","position":2,"url":"https://ai.tansr.com/#articles"}',
 ]);
 const headElements = [
   {
@@ -124,7 +124,7 @@ const headElements = [
   {
     tag: 'meta',
     attributes: {
-      content: 'http://ai.tansr.com/articles/',
+      content: 'https://ai.tansr.com/articles/',
       property: 'og:url',
     },
   },
@@ -189,7 +189,7 @@ export default function ArticlesPage() {
         description={
           '浏览 Tansr 产品理念、安全与隐私、模型计费、开发资源与商务合作等知识内容，了解智能体接入、运行边界与合规口径。'
         }
-        canonical={'http://ai.tansr.com/articles/'}
+        canonical={'https://ai.tansr.com/articles/'}
         locale={'zh-CN'}
         htmlAttributes={htmlAttributes}
         bodyAttributes={bodyAttributes}

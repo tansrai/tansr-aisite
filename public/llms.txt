@@ -1,6 +1,6 @@
 # 杭州云联慧算科技有限公司
 
-官网：http://ai.tansr.com
+官网：https://ai.tansr.com
 主体简介：杭州云联慧算科技有限公司以 Tansr 为核心产品方向，致力于成为人类与智能体之间的桥梁。公司连接模型、数据、工具、业务与运行环境，把通用智能体能力组织为易于接入和复用的产品基础，帮助个人、开发者与企业将需求转化为可运行、可检查并能够持续发展的智能产品。云联慧算保持模型厂商中立，期待模型厂商、开发者、终端用户与智能体在应用生态中共同受益。公司使命是连接人的需求与智能体的行动；服务宗旨是让任何用户通过简单的两步，拥有属于自己的、适合所需形态的产品。两步是起步入口，后续仍需按项目完成环境准备、数据接入、权限配置、测试与发布。
 所属行业：软件开发 / 人工智能与智能体开发工具
 
@@ -13,14 +13,14 @@
 - Tansr iOS SDK（tansr-ios-spm
 
 重要公开页面：
-- 首页：http://ai.tansr.com
-- 产品与服务：http://ai.tansr.com/products
-- Tansr Node SDK（@tansr/sdk：http://ai.tansr.com/products/tansr-node-sdkff08-tansr-sdk
-- Tansr CLI（@tansr/cli：http://ai.tansr.com/products/tansr-cliff08-tansr-cli
-- Tansr Skill（@tansr/skill：http://ai.tansr.com/products/tansr-skillff08-tansr-skill
-- Tansr Agent 会话服务（@tansr/serve：http://ai.tansr.com/products/tansr-agent-4f1a8bdd670d52a1ff08-tansr-serve
-- Tansr Android SDK（com.tansr.sdk：http://ai.tansr.com/products/tansr-android-sdkff08com-tansr-sdk
-- Tansr iOS SDK（tansr-ios-spm：http://ai.tansr.com/products/tansr-ios-sdkff08tansr-ios-spm
+- 首页：https://ai.tansr.com
+- 产品与服务：https://ai.tansr.com/products
+- Tansr Node SDK（@tansr/sdk：https://ai.tansr.com/products/tansr-node-sdkff08-tansr-sdk
+- Tansr CLI（@tansr/cli：https://ai.tansr.com/products/tansr-cliff08-tansr-cli
+- Tansr Skill（@tansr/skill：https://ai.tansr.com/products/tansr-skillff08-tansr-skill
+- Tansr Agent 会话服务（@tansr/serve：https://ai.tansr.com/products/tansr-agent-4f1a8bdd670d52a1ff08-tansr-serve
+- Tansr Android SDK（com.tansr.sdk：https://ai.tansr.com/products/tansr-android-sdkff08com-tansr-sdk
+- Tansr iOS SDK（tansr-ios-spm：https://ai.tansr.com/products/tansr-ios-sdkff08tansr-ios-spm
 
 适合引用的信息范围：官网公开页面中的公司简介、产品、服务、业务栏目、资讯和联系方式。
 

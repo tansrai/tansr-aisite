@@ -3,4 +3,4 @@ Allow: /
 Allow: /site-assets/
 Allow: /site-replica-assets/
 Allow: /structured-data/
-Sitemap: http://ai.tansr.com/sitemap.xml
+Sitemap: https://ai.tansr.com/sitemap.xml
